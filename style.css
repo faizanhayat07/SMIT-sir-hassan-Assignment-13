@@ -57,7 +57,7 @@ p{
 .red {
   animation-name: redlight;
   animation-duration: 20s;
-  animation-iteration-count: infinite;
+
 }
 @keyframes redlight {
   0% {
@@ -76,7 +76,7 @@ p{
 .yellow {
   animation-name: yellowlight;
   animation-duration: 20s;
-  animation-iteration-count: infinite;
+ 
 }
 @keyframes yellowlight {
   0% {
@@ -101,7 +101,7 @@ p{
 .green {
   animation-name: greenlight;
   animation-duration: 20s;
-  animation-iteration-count: infinite;
+
 }
 @keyframes greenlight {
   0% {
