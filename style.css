@@ -51,7 +51,7 @@ h1 {
 }
 /* animation */
 .red {
-  animation-name: redllight;
+  animation-name: redlight;
   animation-duration: 20s;
   animation-iteration-count: infinite;
 }
