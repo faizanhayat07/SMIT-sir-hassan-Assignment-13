@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: white;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+h1 {
+  margin-bottom: 20px;
+  color: black;
+}
+.trafficlight {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 150px;
+  height: 350px;
+  background-color: black;
+  border-radius: 20px;
+  padding: 20px;
+}
+h1 {
+  color: black;
+  margin-bottom: 30px;
+}
+.red {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: red;
+}
+.yellow {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: yellow;
+}
+.green {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: green;
+}
+/* animation */
+.red {
+  animation-name: redllight;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+}
+@keyframes redlight {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 1;
+  }
+  51% {
+    opacity: 0.15;
+  }
+  100% {
+    opacity: 0.15;
+  }
+}
+.yellow {
+  animation-name: yellowlight;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+}
+@keyframes yellowlight {
+  0% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.15;
+  }
+  51% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 1;
+  }
+  76% {
+    opacity: 0.15;
+  }
+  100% {
+    opacity: 0.15;
+  }
+}
+.green {
+  animation-name: greenlight;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+}
+@keyframes greenlight {
+  0% {
+    opacity: 0.15;
+  }
+  75% {
+    opacity: 0.15;
+  }
+  76% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
